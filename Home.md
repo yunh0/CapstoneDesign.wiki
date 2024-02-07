@@ -8,4 +8,6 @@ Welcome to the CapstoneDesign wiki!
 
 # Reference
 
+* [데이터](https://github.com/yunh0/CapstoneDesign/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0)
+ 
 # Develop
