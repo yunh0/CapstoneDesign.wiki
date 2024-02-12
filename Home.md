@@ -4,7 +4,8 @@ Welcome to the CapstoneDesign wiki!
 
 # Document
 
-* [프로젝트 기획서](https://github.com/yunh0/CapstoneDesign/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
+* [보험 주제 개발 설계서.docx](https://github.com/yunh0/CapstoneDesign/files/14235235/default.docx)
+
 
 # Reference
 
